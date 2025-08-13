@@ -1,0 +1,721 @@
+# Page snapshot
+
+```yaml
+- banner:
+  - link "TED Homepage - Ideas change everything":
+    - /url: /
+    - text: Ideas change everything
+  - navigation:
+    - list:
+      - listitem:
+        - button "WATCH"
+        - menu
+      - listitem:
+        - button "DISCOVER"
+        - menu
+      - listitem:
+        - button "ATTEND"
+        - menu
+      - listitem:
+        - button "PARTICIPATE"
+        - menu
+      - listitem:
+        - button "ABOUT"
+        - menu
+  - link "SIGN IN":
+    - /url: https://auth.ted.com/users/new
+  - link "MEMBERSHIP":
+    - /url: https://giving.ted.com/page/ted2025?utm_medium=website&utm_source=main-nav-header&utm_campaign=membership-ted
+  - button "Type to search"
+  - text: Type to search
+  - searchbox "Type to search" [disabled]
+  - button "Cancel" [disabled]
+- main:
+  - link "economics":
+    - /url: /talks?sort=newest&topics%5B0%5D=economics
+    - paragraph: economics
+  - link "How common knowledge shapes the world Common knowledge is the secret engine of social life, letting us coordinate everything from meet-ups to markets to international diplomacy. In this fascinating talk, experimental cognitive scientist Steven Pinker explores its momentous impact, threading together stories of why autocrats fear blank signs, why central bankers mumble and why saying the quiet part out loud can wreck a friendship. With wit and wisdom, he invites us to better understand the ways we get into each other’s heads — and what it means when shared norms wobble. Steven Pinker 105K plays · 1 day":
+    - /url: /talks/steven_pinker_the_hidden_logic_of_human_harmony
+    - paragraph: How common knowledge shapes the world
+    - paragraph: Common knowledge is the secret engine of social life, letting us coordinate everything from meet-ups to markets to international diplomacy. In this fascinating talk, experimental cognitive scientist Steven Pinker explores its momentous impact, threading together stories of why autocrats fear blank signs, why central bankers mumble and why saying the quiet part out loud can wreck a friendship. With wit and wisdom, he invites us to better understand the ways we get into each other’s heads — and what it means when shared norms wobble.
+    - paragraph: Steven Pinker
+    - paragraph: 105K plays · 1 day
+  - link "steven_pinker_the_hidden_logic_of_human_harmony":
+    - /url: /talks/steven_pinker_the_hidden_logic_of_human_harmony
+    - img "steven_pinker_the_hidden_logic_of_human_harmony"
+  - link "nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east 11 min":
+    - /url: /talks/nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east
+    - img "nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east"
+    - paragraph: 11 min
+  - link "environment":
+    - /url: /talks?sort=newest&topics%5B0%5D=environment
+    - paragraph: environment
+  - link "An unexpected plan for peace in the Middle East Nada Majdalani · 277K plays · 29 days ago":
+    - /url: /talks/nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east
+    - paragraph: An unexpected plan for peace in the Middle East
+    - paragraph: Nada Majdalani · 277K plays · 29 days ago
+  - link "michael_sun_how_to_recapture_the_joy_of_the_early_internet 10 min":
+    - /url: /talks/michael_sun_how_to_recapture_the_joy_of_the_early_internet
+    - img "michael_sun_how_to_recapture_the_joy_of_the_early_internet"
+    - paragraph: 10 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "How to recapture the joy of the early internet Michael Sun · 237K plays · 12 days ago":
+    - /url: /talks/michael_sun_how_to_recapture_the_joy_of_the_early_internet
+    - paragraph: How to recapture the joy of the early internet
+    - paragraph: Michael Sun · 237K plays · 12 days ago
+  - link "eric_schmidt_the_ai_revolution_is_underhyped 25 min":
+    - /url: /talks/eric_schmidt_the_ai_revolution_is_underhyped
+    - img "eric_schmidt_the_ai_revolution_is_underhyped"
+    - paragraph: 25 min
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+    - paragraph: technology
+  - link "The AI revolution is underhyped Eric Schmidt · 2.25M plays · 3 months ago":
+    - /url: /talks/eric_schmidt_the_ai_revolution_is_underhyped
+    - paragraph: The AI revolution is underhyped
+    - paragraph: Eric Schmidt · 2.25M plays · 3 months ago
+  - link "dame_stephanie_shirley_why_do_ambitious_women_have_flat_heads 13 min":
+    - /url: /talks/dame_stephanie_shirley_why_do_ambitious_women_have_flat_heads
+    - img "dame_stephanie_shirley_why_do_ambitious_women_have_flat_heads"
+    - paragraph: 13 min
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+    - paragraph: technology
+  - link "Why do ambitious women have flat heads? Dame Stephanie Shirley · 2.31M plays · 10 years ago":
+    - /url: /talks/dame_stephanie_shirley_why_do_ambitious_women_have_flat_heads
+    - paragraph: Why do ambitious women have flat heads?
+    - paragraph: Dame Stephanie Shirley · 2.31M plays · 10 years ago
+  - paragraph: Discover
+  - link "AI":
+    - /url: /topics/ai
+    - paragraph: AI
+  - link "Technology":
+    - /url: /topics/technology
+    - paragraph: Technology
+  - link "Sustainability":
+    - /url: /topics/sustainability
+    - paragraph: Sustainability
+  - link "Business":
+    - /url: /topics/business
+    - paragraph: Business
+  - link "Health":
+    - /url: /topics/health
+    - paragraph: Health
+  - link "Personal Growth":
+    - /url: /topics/personal+growth
+    - paragraph: Personal Growth
+  - link "TED-Ed":
+    - /url: /talks?sort=newest&topics%5B0%5D=ted-ed
+    - paragraph: TED-Ed
+  - link "Psychology":
+    - /url: /talks?sort=newest&topics%5B0%5D=psychology
+    - paragraph: Psychology
+  - link "Leadership":
+    - /url: /talks?sort=newest&topics%5B0%5D=leadership
+    - paragraph: Leadership
+  - link "Education":
+    - /url: /talks?sort=newest&topics%5B0%5D=education
+    - paragraph: Education
+  - link "Sleep":
+    - /url: /talks?sort=newest&topics%5B0%5D=sleep
+    - paragraph: Sleep
+  - link "Mental Health":
+    - /url: /talks?sort=newest&topics%5B0%5D=mental+health
+    - paragraph: Mental Health
+  - link "Motivation":
+    - /url: /talks?sort=newest&topics%5B0%5D=motivation
+    - paragraph: Motivation
+  - link "Communication":
+    - /url: /talks?sort=newest&topics%5B0%5D=communication
+    - paragraph: Communication
+  - link "Sports":
+    - /url: /talks?sort=newest&topics%5B0%5D=sports
+    - paragraph: Sports
+  - button
+  - link "See all":
+    - /url: /talks?sort=newest
+    - paragraph: See all
+  - img
+  - text: RECOMMENDED FOR YOU
+  - link "Why AI is our ultimate test and greatest invitation 15 min":
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - img "Why AI is our ultimate test and greatest invitation"
+    - text: 15 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - 'link "Why AI is our ultimate test and greatest invitation Technologist Tristan Harris has an urgent question: What if the way we’re deploying the world’s most powerful technology — artificial intelligence — isn’t inevitable, but a choice? In this eye-opening talk, he calls on us to learn from the mistakes of social media’s catastrophic rollout and confront the predictable dangers of reckless AI development, offering a “narrow path” where power is matched with responsibility, foresight and wisdom. Tristan Harris · 541K plays · 3 months ago"':
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - paragraph: Why AI is our ultimate test and greatest invitation
+    - paragraph: "Technologist Tristan Harris has an urgent question: What if the way we’re deploying the world’s most powerful technology — artificial intelligence — isn’t inevitable, but a choice? In this eye-opening talk, he calls on us to learn from the mistakes of social media’s catastrophic rollout and confront the predictable dangers of reckless AI development, offering a “narrow path” where power is matched with responsibility, foresight and wisdom."
+    - paragraph: Tristan Harris · 541K plays · 3 months ago
+  - link "3 reasons to take risks like a teenager 7 min":
+    - /url: /talks/adriana_galvan_3_reasons_to_take_risks_like_a_teenager
+    - img "3 reasons to take risks like a teenager"
+    - text: 7 min
+  - link "science":
+    - /url: /talks?sort=newest&topics%5B0%5D=science
+    - paragraph: science
+  - link "3 reasons to take risks like a teenager Is embracing your inner teenager the key to thriving in adulthood? Neuroscientist Adriana Galván shares three powerful lessons from decades of research into adolescent brain development, exploring what teens can teach us about embracing uncertainty, challenging the status quo and taking strategic risks — all tools for a bold, brave life. Adriana Galván · 503K plays · 8 months ago":
+    - /url: /talks/adriana_galvan_3_reasons_to_take_risks_like_a_teenager
+    - paragraph: 3 reasons to take risks like a teenager
+    - paragraph: Is embracing your inner teenager the key to thriving in adulthood? Neuroscientist Adriana Galván shares three powerful lessons from decades of research into adolescent brain development, exploring what teens can teach us about embracing uncertainty, challenging the status quo and taking strategic risks — all tools for a bold, brave life.
+    - paragraph: Adriana Galván · 503K plays · 8 months ago
+  - link "psychology":
+    - /url: /talks?sort=newest&topics%5B0%5D=psychology
+    - paragraph: psychology
+  - link "How to live a meaningful life Brian S. Lowery · 900K plays · 11 months ago":
+    - /url: /talks/brian_s_lowery_how_to_live_a_meaningful_life
+    - paragraph: How to live a meaningful life
+    - paragraph: Brian S. Lowery · 900K plays · 11 months ago
+  - link "business":
+    - /url: /talks?sort=newest&topics%5B0%5D=business
+    - paragraph: business
+  - link "An activist investor on challenging the status quo Bill Ackman · 706K plays · 1 year ago":
+    - /url: /talks/bill_ackman_an_activist_investor_on_challenging_the_status_quo
+    - paragraph: An activist investor on challenging the status quo
+    - paragraph: Bill Ackman · 706K plays · 1 year ago
+  - link "social change":
+    - /url: /talks?sort=newest&topics%5B0%5D=social%20change
+    - paragraph: social change
+  - link "Birds aren't real? How a conspiracy takes flight Peter McIndoe · 2.21M plays · 2 years ago":
+    - /url: /talks/peter_mcindoe_birds_aren_t_real_how_a_conspiracy_takes_flight
+    - paragraph: Birds aren't real? How a conspiracy takes flight
+    - paragraph: Peter McIndoe · 2.21M plays · 2 years ago
+  - text: Newest from TED
+  - link "Browse all Newest":
+    - /url: /talks?sort=newest
+  - link "elise_cutts_why_is_earth_s_tilt_so_important 4 min":
+    - /url: /talks/elise_cutts_why_is_earth_s_tilt_so_important
+    - img "elise_cutts_why_is_earth_s_tilt_so_important"
+    - paragraph: 4 min
+  - link "science":
+    - /url: /talks?sort=newest&topics%5B0%5D=science
+    - paragraph: science
+  - link "Why is Earth’s tilt so important? Elise Cutts · 5 hours ago":
+    - /url: /talks/elise_cutts_why_is_earth_s_tilt_so_important
+    - paragraph: Why is Earth’s tilt so important?
+    - paragraph: Elise Cutts · 5 hours ago
+  - link "anuj_tanna_a_corporate_job_isn_t_the_only_path_to_success_here_s_where_to_look_next 12 min":
+    - /url: /talks/anuj_tanna_a_corporate_job_isn_t_the_only_path_to_success_here_s_where_to_look_next
+    - img "anuj_tanna_a_corporate_job_isn_t_the_only_path_to_success_here_s_where_to_look_next"
+    - paragraph: 12 min
+  - link "business":
+    - /url: /talks?sort=newest&topics%5B0%5D=business
+    - paragraph: business
+  - link "A corporate job isn’t the only path to success. Here’s where to look next Anuj Tanna · 5 hours ago":
+    - /url: /talks/anuj_tanna_a_corporate_job_isn_t_the_only_path_to_success_here_s_where_to_look_next
+    - paragraph: A corporate job isn’t the only path to success. Here’s where to look next
+    - paragraph: Anuj Tanna · 5 hours ago
+  - link "steven_pinker_the_hidden_logic_of_human_harmony 13 min":
+    - /url: /talks/steven_pinker_the_hidden_logic_of_human_harmony
+    - img "steven_pinker_the_hidden_logic_of_human_harmony"
+    - paragraph: 13 min
+  - link "economics":
+    - /url: /talks?sort=newest&topics%5B0%5D=economics
+    - paragraph: economics
+  - link "The hidden logic of human harmony Steven Pinker · 105K plays · 1 day ago":
+    - /url: /talks/steven_pinker_the_hidden_logic_of_human_harmony
+    - paragraph: The hidden logic of human harmony
+    - paragraph: Steven Pinker · 105K plays · 1 day ago
+  - link "molly_hemstreet_a_bold_idea_to_rebuild_the_working_class 7 min":
+    - /url: /talks/molly_hemstreet_a_bold_idea_to_rebuild_the_working_class
+    - img "molly_hemstreet_a_bold_idea_to_rebuild_the_working_class"
+    - paragraph: 7 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "A bold idea to rebuild the working class Molly Hemstreet · 202K plays · 4 days ago":
+    - /url: /talks/molly_hemstreet_a_bold_idea_to_rebuild_the_working_class
+    - paragraph: A bold idea to rebuild the working class
+    - paragraph: Molly Hemstreet · 202K plays · 4 days ago
+  - text: POPULAR ON TED
+  - link "Browse all Popular":
+    - /url: /talks?sort=newest
+  - link "scott_loarie_the_surprising_power_of_your_nature_photos 11 min":
+    - /url: /talks/scott_loarie_the_surprising_power_of_your_nature_photos
+    - img "scott_loarie_the_surprising_power_of_your_nature_photos"
+    - paragraph: 11 min
+  - link "climate change":
+    - /url: /talks?sort=newest&topics%5B0%5D=climate%20change
+    - paragraph: climate change
+  - link "The surprising power of your nature photos Scott Loarie · 380K plays · 2 months ago":
+    - /url: /talks/scott_loarie_the_surprising_power_of_your_nature_photos
+    - paragraph: The surprising power of your nature photos
+    - paragraph: Scott Loarie · 380K plays · 2 months ago
+  - link "ian_bremmer_why_ukraine_s_drone_attack_on_russia_changes_war_forever 44 min":
+    - /url: /talks/ian_bremmer_why_ukraine_s_drone_attack_on_russia_changes_war_forever
+    - img "ian_bremmer_why_ukraine_s_drone_attack_on_russia_changes_war_forever"
+    - paragraph: 44 min
+  - link "global issues":
+    - /url: /talks?sort=newest&topics%5B0%5D=global%20issues
+    - paragraph: global issues
+  - link "Why Ukraine's drone attack on Russia changes war forever Ian Bremmer · 705K plays · 2 months ago":
+    - /url: /talks/ian_bremmer_why_ukraine_s_drone_attack_on_russia_changes_war_forever
+    - paragraph: Why Ukraine's drone attack on Russia changes war forever
+    - paragraph: Ian Bremmer · 705K plays · 2 months ago
+  - link "eric_schmidt_the_ai_revolution_is_underhyped 25 min":
+    - /url: /talks/eric_schmidt_the_ai_revolution_is_underhyped
+    - img "eric_schmidt_the_ai_revolution_is_underhyped"
+    - paragraph: 25 min
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+    - paragraph: technology
+  - link "The AI revolution is underhyped Eric Schmidt · 2.25M plays · 3 months ago":
+    - /url: /talks/eric_schmidt_the_ai_revolution_is_underhyped
+    - paragraph: The AI revolution is underhyped
+    - paragraph: Eric Schmidt · 2.25M plays · 3 months ago
+  - link "tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation 15 min":
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - img "tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation"
+    - paragraph: 15 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "Why AI is our ultimate test and greatest invitation Tristan Harris · 541K plays · 3 months ago":
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - paragraph: Why AI is our ultimate test and greatest invitation
+    - paragraph: Tristan Harris · 541K plays · 3 months ago
+  - link "Envision a future without limits":
+    - /url: https://conferences.ted.com/tednext2025?utm_medium=website&utm_source=spotlight&utm_campaign=tednext2025-awareness
+    - paragraph: Envision a future without limits
+  - paragraph: Join us at TEDNext to connect with trailblazers, gain profound insights and equip yourself with the tools to pursue your boldest ambitions. Secure your early supporter pass today.
+  - link "Join us":
+    - /url: https://conferences.ted.com/tednext2025?utm_medium=website&utm_source=spotlight&utm_campaign=tednext2025-awareness
+  - link "TEDNext | November 9-11, Atlanta, GA":
+    - /url: https://conferences.ted.com/tednext2025?utm_medium=website&utm_source=spotlight&utm_campaign=tednext2025-awareness
+    - img "TEDNext | November 9-11, Atlanta, GA"
+  - text: Trending ideas
+  - paragraph: AI
+  - paragraph: Gain a deeper understanding of AI and its impact on our world — uncover its potential, and feel inspired to tackle this transformative field.
+  - link "Browse all AI":
+    - /url: /talks?sort=newest&topics%5B0%5D=ai
+    - paragraph: Browse all AI
+  - link "peter_wilczynski_the_multidimensional_magic_of_modern_maps":
+    - /url: /talks/peter_wilczynski_the_multidimensional_magic_of_modern_maps
+    - img "peter_wilczynski_the_multidimensional_magic_of_modern_maps"
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+    - paragraph: technology
+  - 'link "The multidimensional magic of modern maps Maps have long helped us understand the world — now, they can help us shape it. Digital cartographer Peter Wilczynski introduces the Living Globe: a real-time, data-rich digital twin of Earth that fuses satellite imagery, sensor data and AI. Watch for a glimpse of the future of maps — and learn how these new tools can help us build the future without wrecking the planet. Peter Wilczynski · 237K plays · 14 days ago"':
+    - /url: /talks/peter_wilczynski_the_multidimensional_magic_of_modern_maps
+    - paragraph: The multidimensional magic of modern maps
+    - paragraph: "Maps have long helped us understand the world — now, they can help us shape it. Digital cartographer Peter Wilczynski introduces the Living Globe: a real-time, data-rich digital twin of Earth that fuses satellite imagery, sensor data and AI. Watch for a glimpse of the future of maps — and learn how these new tools can help us build the future without wrecking the planet."
+    - paragraph: Peter Wilczynski · 237K plays · 14 days ago
+  - link "tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation 15 min":
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - img "tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation"
+    - paragraph: 15 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+  - link "Why AI is our ultimate test and greatest invitation Tristan Harris · 541K plays · 3 months ago":
+    - /url: /talks/tristan_harris_why_ai_is_our_ultimate_test_and_greatest_invitation
+    - paragraph: Why AI is our ultimate test and greatest invitation
+    - paragraph: Tristan Harris · 541K plays · 3 months ago
+  - link "ed_newton_rex_how_ai_models_steal_creative_work_and_what_to_do_about_it 15 min":
+    - /url: /talks/ed_newton_rex_how_ai_models_steal_creative_work_and_what_to_do_about_it
+    - img "ed_newton_rex_how_ai_models_steal_creative_work_and_what_to_do_about_it"
+    - paragraph: 15 min
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+  - link "How AI models steal creative work — and what to do about it Ed Newton-Rex · 512K plays · 6 months ago":
+    - /url: /talks/ed_newton_rex_how_ai_models_steal_creative_work_and_what_to_do_about_it
+    - paragraph: How AI models steal creative work — and what to do about it
+    - paragraph: Ed Newton-Rex · 512K plays · 6 months ago
+  - paragraph: TED-Ed
+  - paragraph: TED-Ed's captivating video animations ignite curiosity and make complex topics irresistibly engaging. Come scratch your itch to learn.
+  - link "Browse all TED-Ed animations":
+    - /url: /talks?sort=newest&topics%5B0%5D=ted-ed
+    - paragraph: Browse all TED-Ed animations
+  - link "stephen_esposito_the_greek_tragedy_of_oedipus_daughter":
+    - /url: /talks/stephen_esposito_the_greek_tragedy_of_oedipus_daughter
+    - img "stephen_esposito_the_greek_tragedy_of_oedipus_daughter"
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=ted-ed&topics%5B1%5D=culture
+    - paragraph: culture
+  - link "The Greek tragedy of Oedipus' daughter The gods watched as Oedipus’ daughter, Antigone, stole out of the palace in Thebes the morning after a devastating battle. Antigone was on a dangerous mission to do what she felt was right, though it meant risking her life. She sought to abide by divine law and honor her late brother Polyneices through burial— but the king had other plans. Stephen Esposito shares the tragic Greek tale of Antigone. [Directed by Josh Pilch, Augenblick Studios, narrated by Susan Zimmerman, music by Kevin MacLeod]. Stephen Esposito · 147K plays · 12 days ago":
+    - /url: /talks/stephen_esposito_the_greek_tragedy_of_oedipus_daughter
+    - paragraph: The Greek tragedy of Oedipus' daughter
+    - paragraph: The gods watched as Oedipus’ daughter, Antigone, stole out of the palace in Thebes the morning after a devastating battle. Antigone was on a dangerous mission to do what she felt was right, though it meant risking her life. She sought to abide by divine law and honor her late brother Polyneices through burial— but the king had other plans. Stephen Esposito shares the tragic Greek tale of Antigone. [Directed by Josh Pilch, Augenblick Studios, narrated by Susan Zimmerman, music by Kevin MacLeod].
+    - paragraph: Stephen Esposito · 147K plays · 12 days ago
+  - link "andy_peterson_and_zack_patterson_the_math_behind_michael_jordan_s_legendary_hang_time 3 min":
+    - /url: /talks/andy_peterson_and_zack_patterson_the_math_behind_michael_jordan_s_legendary_hang_time
+    - img "andy_peterson_and_zack_patterson_the_math_behind_michael_jordan_s_legendary_hang_time"
+    - paragraph: 3 min
+  - link "science":
+    - /url: /talks?sort=newest&topics%5B0%5D=ted-ed&topics%5B1%5D=science
+  - link "The math behind Michael Jordan's legendary hang time Andy Peterson and Zack Patterson · 1.45M plays · 5 months ago":
+    - /url: /talks/andy_peterson_and_zack_patterson_the_math_behind_michael_jordan_s_legendary_hang_time
+    - paragraph: The math behind Michael Jordan's legendary hang time
+    - paragraph: Andy Peterson and Zack Patterson · 1.45M plays · 5 months ago
+  - link "emma_bryce_what_does_the_liver_do 3 min":
+    - /url: /talks/emma_bryce_what_does_the_liver_do
+    - img "emma_bryce_what_does_the_liver_do"
+    - paragraph: 3 min
+  - link "education":
+    - /url: /talks?sort=newest&topics%5B0%5D=ted-ed&topics%5B1%5D=education
+  - link "What does the liver do? Emma Bryce · 3.18M plays · 5 months ago":
+    - /url: /talks/emma_bryce_what_does_the_liver_do
+    - paragraph: What does the liver do?
+    - paragraph: Emma Bryce · 3.18M plays · 5 months ago
+  - paragraph: Psychology
+  - paragraph: Grab a front-row seat to unravelling the mysteries of the human mind and embark on a journey of self-discovery.
+  - link "Browse all Psychology":
+    - /url: /talks?sort=newest&topics%5B0%5D=psychology
+    - paragraph: Browse all Psychology
+  - link "terry_kupers_what_happens_to_your_brain_without_any_social_contact":
+    - /url: /talks/terry_kupers_what_happens_to_your_brain_without_any_social_contact
+    - img "terry_kupers_what_happens_to_your_brain_without_any_social_contact"
+  - link "education":
+    - /url: /talks?sort=newest&topics%5B0%5D=education
+    - paragraph: education
+  - link "What happens to your brain without any social contact? Everyone needs time to themselves, and peaceful solitude has stress-relieving benefits. But when being alone is forced upon you, the effects can be surprisingly extensive. And though different people experience distinct effects, symptoms tend to become more severe and persistent the longer one’s isolated. So, how exactly does isolation affect your body and brain? Terry Kupers investigates. [Directed by Camille Bovey, narrated by Addison Anderson, music by Stephen LaRosa]. Terry Kupers · 2.98M plays · 26 days ago":
+    - /url: /talks/terry_kupers_what_happens_to_your_brain_without_any_social_contact
+    - paragraph: What happens to your brain without any social contact?
+    - paragraph: Everyone needs time to themselves, and peaceful solitude has stress-relieving benefits. But when being alone is forced upon you, the effects can be surprisingly extensive. And though different people experience distinct effects, symptoms tend to become more severe and persistent the longer one’s isolated. So, how exactly does isolation affect your body and brain? Terry Kupers investigates. [Directed by Camille Bovey, narrated by Addison Anderson, music by Stephen LaRosa].
+    - paragraph: Terry Kupers · 2.98M plays · 26 days ago
+  - link "baron_ryan_and_stephanie_r_yates_anyabwile_how_do_you_stop_caring_what_others_think_a_filmmaker_and_a_therapist_answer 25 min":
+    - /url: /talks/baron_ryan_and_stephanie_r_yates_anyabwile_how_do_you_stop_caring_what_others_think_a_filmmaker_and_a_therapist_answer
+    - img "baron_ryan_and_stephanie_r_yates_anyabwile_how_do_you_stop_caring_what_others_think_a_filmmaker_and_a_therapist_answer"
+    - paragraph: 25 min
+  - link "health":
+    - /url: /talks?sort=newest&topics%5B0%5D=health
+  - link "How do you stop caring what others think? A filmmaker and a therapist answer Baron Ryan and Stephanie R. Yates-Anyabwile · 358K plays · 2 months ago":
+    - /url: /talks/baron_ryan_and_stephanie_r_yates_anyabwile_how_do_you_stop_caring_what_others_think_a_filmmaker_and_a_therapist_answer
+    - paragraph: How do you stop caring what others think? A filmmaker and a therapist answer
+    - paragraph: Baron Ryan and Stephanie R. Yates-Anyabwile · 358K plays · 2 months ago
+  - link "alison_darcy_the_mental_health_ai_chatbot_made_for_real_life 13 min":
+    - /url: /talks/alison_darcy_the_mental_health_ai_chatbot_made_for_real_life
+    - img "alison_darcy_the_mental_health_ai_chatbot_made_for_real_life"
+    - paragraph: 13 min
+  - link "psychology":
+    - /url: /talks?sort=newest&topics%5B0%5D=psychology
+  - link "The mental health AI chatbot made for real life Alison Darcy · 350K plays · 3 months ago":
+    - /url: /talks/alison_darcy_the_mental_health_ai_chatbot_made_for_real_life
+    - paragraph: The mental health AI chatbot made for real life
+    - paragraph: Alison Darcy · 350K plays · 3 months ago
+  - paragraph: trending tedx ideas
+  - link "1":
+    - /url: /talks/michael_sun_how_to_recapture_the_joy_of_the_early_internet
+    - paragraph: "1"
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "How to recapture the joy of the early internet Michael Sun · 237K plays · 12 days ago":
+    - /url: /talks/michael_sun_how_to_recapture_the_joy_of_the_early_internet
+    - paragraph: How to recapture the joy of the early internet
+    - paragraph: Michael Sun · 237K plays · 12 days ago
+  - link "4":
+    - /url: /talks/sahar_zand_why_iranians_are_cutting_their_hair_for_woman_life_freedom
+    - paragraph: "4"
+  - link "social change":
+    - /url: /talks?sort=newest&topics%5B0%5D=social%20change
+    - paragraph: social change
+  - link "Why Iranians are cutting their hair for \"Woman, Life, Freedom\" Sahar Zand · 1.12M plays · 2 years ago":
+    - /url: /talks/sahar_zand_why_iranians_are_cutting_their_hair_for_woman_life_freedom
+    - paragraph: Why Iranians are cutting their hair for "Woman, Life, Freedom"
+    - paragraph: Sahar Zand · 1.12M plays · 2 years ago
+  - link "2":
+    - /url: /talks/mena_fombo_no_you_cannot_touch_my_hair_jun_2023
+    - paragraph: "2"
+  - link "social change":
+    - /url: /talks?sort=newest&topics%5B0%5D=social%20change
+    - paragraph: social change
+  - link "No. You cannot touch my hair! Mena Fombo · 1.14M plays · 2 years ago":
+    - /url: /talks/mena_fombo_no_you_cannot_touch_my_hair_jun_2023
+    - paragraph: No. You cannot touch my hair!
+    - paragraph: Mena Fombo · 1.14M plays · 2 years ago
+  - link "5":
+    - /url: /talks/julian_delgado_lopera_the_poetry_of_everyday_language
+    - paragraph: "5"
+  - link "social change":
+    - /url: /talks?sort=newest&topics%5B0%5D=social%20change
+    - paragraph: social change
+  - link "The poetry of everyday language Julián Delgado Lopera · 1.23M plays · 2 years ago":
+    - /url: /talks/julian_delgado_lopera_the_poetry_of_everyday_language
+    - paragraph: The poetry of everyday language
+    - paragraph: Julián Delgado Lopera · 1.23M plays · 2 years ago
+  - link "3":
+    - /url: /talks/lindsey_a_sherrill_are_you_an_ethical_true_crime_fan_4_questions_to_ask
+    - paragraph: "3"
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "Are you an ethical true crime fan? 4 questions to ask Lindsey A. Sherrill · 1.24M plays · 2 years ago":
+    - /url: /talks/lindsey_a_sherrill_are_you_an_ethical_true_crime_fan_4_questions_to_ask
+    - paragraph: Are you an ethical true crime fan? 4 questions to ask
+    - paragraph: Lindsey A. Sherrill · 1.24M plays · 2 years ago
+  - link "6":
+    - /url: /talks/ordinary_things_who_owns_the_internet_of_the_future
+    - paragraph: "6"
+  - link "technology":
+    - /url: /talks?sort=newest&topics%5B0%5D=technology
+    - paragraph: technology
+  - link "Who owns the internet of the future? Ordinary Things · 1.40M plays · 2 years ago":
+    - /url: /talks/ordinary_things_who_owns_the_internet_of_the_future
+    - paragraph: Who owns the internet of the future?
+    - paragraph: Ordinary Things · 1.40M plays · 2 years ago
+  - link "Ideas change everything.":
+    - /url: https://www.ted.com/about?utm_medium=website&utm_source=homepage-spotlight_dark-theme&utm_campaign=about-ted&utm_term=title
+    - paragraph: Ideas change everything.
+  - paragraph: TED is a nonprofit that shares educational and inspiring ideas with billions of people worldwide to catalyze change across individuals, communities and ultimately, humanity.
+  - link "Learn more about TED":
+    - /url: https://www.ted.com/about?utm_medium=website&utm_source=homepage-spotlight_dark-theme&utm_campaign=about-ted&utm_term=button
+  - link:
+    - /url: https://www.ted.com/about?utm_medium=website&utm_source=homepage-spotlight_dark-theme&utm_campaign=about-ted&utm_term=image
+  - text: "Countdown: Take action on climate change"
+  - link "Browse all Sustainability":
+    - /url: /talks?sort=newest&topics%5B0%5D=sustainability
+  - link "climate change":
+    - /url: /talks?sort=newest&topics%5B0%5D=climate%20change
+    - paragraph: climate change
+  - link "A small nation’s surprising solution to unemployment James Mnyupe · 249K plays · 15 days ago":
+    - /url: /talks/james_mnyupe_a_small_nation_s_surprising_solution_to_unemployment
+    - paragraph: A small nation’s surprising solution to unemployment
+    - paragraph: James Mnyupe · 249K plays · 15 days ago
+  - link "james_mnyupe_a_small_nation_s_surprising_solution_to_unemployment":
+    - /url: /talks/james_mnyupe_a_small_nation_s_surprising_solution_to_unemployment
+    - img "james_mnyupe_a_small_nation_s_surprising_solution_to_unemployment"
+  - link "environment":
+    - /url: /talks?sort=newest&topics%5B0%5D=environment
+    - paragraph: environment
+  - link "An unexpected plan for peace in the Middle East Nada Majdalani · 277K plays · 29 days ago":
+    - /url: /talks/nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east
+    - paragraph: An unexpected plan for peace in the Middle East
+    - paragraph: Nada Majdalani · 277K plays · 29 days ago
+  - link "nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east":
+    - /url: /talks/nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east
+    - img "nada_majdalani_an_unexpected_plan_for_peace_in_the_middle_east"
+  - link "climate change":
+    - /url: /talks?sort=newest&topics%5B0%5D=climate%20change
+    - paragraph: climate change
+  - link "The best way to lower Earth’s temperature — fast Daniel Zavala-Araiza · 545K plays · 4 months ago":
+    - /url: /talks/daniel_zavala_araiza_the_best_way_to_lower_earth_s_temperature_fast
+    - paragraph: The best way to lower Earth’s temperature — fast
+    - paragraph: Daniel Zavala-Araiza · 545K plays · 4 months ago
+  - link "daniel_zavala_araiza_the_best_way_to_lower_earth_s_temperature_fast":
+    - /url: /talks/daniel_zavala_araiza_the_best_way_to_lower_earth_s_temperature_fast
+    - img "daniel_zavala_araiza_the_best_way_to_lower_earth_s_temperature_fast"
+  - img
+  - text: Popular podcast episodes
+  - link "Browse all Podcasts":
+    - /url: /talks?q=podcast-audio-only&sort=newest
+  - link "133708 18 min":
+    - /url: /talks/133708
+    - img "133708"
+    - paragraph: 18 min
+  - link "communication":
+    - /url: /talks?sort=newest&topics%5B0%5D=communication
+    - paragraph: communication
+  - link "Reducing toxic polarization – one conversation at a time Dave Isay, Elise Hu · 1 year ago":
+    - /url: /talks/133708
+    - paragraph: Reducing toxic polarization – one conversation at a time
+    - paragraph: Dave Isay, Elise Hu · 1 year ago
+  - link "133618 27 min":
+    - /url: /talks/133618
+    - img "133618"
+    - paragraph: 27 min
+  - link "literature":
+    - /url: /talks?sort=newest&topics%5B0%5D=literature
+    - paragraph: literature
+  - 'link "TED Talks Daily Book Club: Horse Barbie Geena Rocero, Elise Hu · 1 year ago"':
+    - /url: /talks/133618
+    - paragraph: "TED Talks Daily Book Club: Horse Barbie"
+    - paragraph: Geena Rocero, Elise Hu · 1 year ago
+  - link "131782 32 min":
+    - /url: /talks/131782
+    - img "131782"
+    - paragraph: 32 min
+  - link "culture":
+    - /url: /talks?sort=newest&topics%5B0%5D=culture
+    - paragraph: culture
+  - link "Fixable Live - A conversation with Scott Galloway Scott Galloway, Frances Frei, Anne Morriss · 1 year ago":
+    - /url: /talks/131782
+    - paragraph: Fixable Live - A conversation with Scott Galloway
+    - paragraph: Scott Galloway, Frances Frei, Anne Morriss · 1 year ago
+  - link "131781 63 min":
+    - /url: /talks/131781
+    - img "131781"
+    - paragraph: 63 min
+  - link "entertainment":
+    - /url: /talks?sort=newest&topics%5B0%5D=entertainment
+    - paragraph: entertainment
+  - link "Carrie Brownstein Debbie Millman · 1 year ago":
+    - /url: /talks/131781
+    - paragraph: Carrie Brownstein
+    - paragraph: Debbie Millman · 1 year ago
+  - text: WEEKLY
+  - img "tedRecommendsNewsletterSubscriber"
+  - text: TED Recommends TED, tailored for you
+  - button "Select":
+    - paragraph: Select
+  - text: DAILY
+  - img "tedTalksDailyNewsletterSubscriber"
+  - text: TED Talks Daily The latest from TED
+  - button "Select":
+    - paragraph: Select
+  - text: WEEKLY
+  - img "tedEdWeeklyNewsletterSubscriber"
+  - text: TED-Ed Learn something new
+  - button "Select":
+    - paragraph: Select
+  - text: BIWEEKLY
+  - img "tedTalksTechNewsletterSubscriber"
+  - text: TED Tech Tech news, talks + more
+  - button "Select":
+    - paragraph: Select
+  - heading "Newsletters" [level=3]
+  - text: Get talks sent to your inbox based on your interests.
+  - textbox
+  - text: What is your email?
+  - button "Subscribe now" [disabled]:
+    - paragraph: Subscribe now
+  - text: By subscribing, you accept the terms of
+  - link "TED's Privacy Policy":
+    - /url: /about/our-organization/our-policies-terms/privacy-policy
+- contentinfo:
+  - contentinfo:
+    - img
+    - navigation:
+      - text: Explore
+      - list:
+        - listitem:
+          - link "TEDx":
+            - /url: /about/programs-initiatives/tedx-program
+        - listitem:
+          - link "TED Fellows":
+            - /url: https://fellows.ted.com
+        - listitem:
+          - link "TED Ed":
+            - /url: /about/programs/ted-ed
+        - listitem:
+          - link "TED Translators":
+            - /url: /about/programs-initiatives/ted-translators
+        - listitem:
+          - link "TED Institute":
+            - /url: /about/programs-initiatives/ted-institute
+        - listitem:
+          - link "The Audacious Project":
+            - /url: /about/programs-initiatives/the-audacious-project
+        - listitem:
+          - link "TED@Work":
+            - /url: https://tedatwork.ted.com
+        - listitem:
+          - link "Podcasts":
+            - /url: /podcasts
+        - listitem:
+          - link "TED Blog":
+            - /url: https://blog.ted.com
+        - listitem:
+          - link "More ways to get TED":
+            - /url: /about/programs-initiatives/ted-talks/ways-to-get-ted-talks
+      - text: Our community
+      - list:
+        - listitem:
+          - link "TED Speakers":
+            - /url: /people/speakers
+        - listitem:
+          - link "TED Fellows":
+            - /url: https://fellows.ted.com/directory
+        - listitem:
+          - link "TED Translators":
+            - /url: /people/translators
+        - listitem:
+          - link "TEDx Organizers":
+            - /url: /people/tedx
+        - listitem:
+          - link "TED Community":
+            - /url: /people
+    - text: Newsletters
+    - img
+    - text: Get the latest talks Get a daily email featuring the latest talk, plus a quick mix of trending content.
+    - textbox "What's your email?"
+    - button "Subscribe":
+      - paragraph: Subscribe
+    - text: By subscribing, you understand and agree that we will store, process and manage your personal information according to our
+    - link "Privacy Policy":
+      - /url: /about/our-organization/our-policies-terms/privacy-policy
+    - link "Become a TED Member":
+      - /url: /membership?utm_medium=website&utm_source=footer&utm_campaign=membership-ted
+      - text: Become a TED Member
+      - img
+    - text: TED Members help billions of people worldwide access inspiring ideas. Plus, they get exclusive benefits like invite-only events with speakers. Join today for a brighter future - and a better you. Follow TED
+    - link "LinkedIn":
+      - /url: https://www.linkedin.com/company/ted-conferences/
+      - img "LinkedIn"
+    - link "Twitter":
+      - /url: https://twitter.com/tedtalks
+      - img "Twitter"
+    - link "Instagram":
+      - /url: https://instagram.com/ted
+      - img "Instagram"
+    - link "YouTube":
+      - /url: https://www.youtube.com/ted
+      - img "YouTube"
+    - link "Facebook":
+      - /url: https://www.facebook.com/TED
+      - img "Facebook"
+    - text: Download the TED App
+    - link "Google Play":
+      - /url: https://play.google.com/store/apps/details?id=com.ted.android&utm_medium=email&utm_source=ted_talks_daily_newsletter&utm_campaign=daily&user_email_address=f325af12e52a26ff58bb171ffc448307
+      - img "Google Play"
+    - link "Apple Store":
+      - /url: https://apps.apple.com/app/apple-store/id376183339?user_email_address=f325af12e52a26ff58bb171ffc448307&utm_campaign=daily&utm_medium=email&utm_source=ted_talks_daily_newsletter
+      - img "Apple Store"
+    - navigation:
+      - list:
+        - listitem:
+          - link "TED Talks Usage Policy":
+            - /url: /about/our-organization/our-policies-terms/ted-talks-usage-policy
+        - listitem:
+          - link "Privacy Policy":
+            - /url: /about/our-organization/our-policies-terms/privacy-policy
+        - listitem:
+          - link "Advertising / Partnership":
+            - /url: /about/partner-with-ted
+        - listitem:
+          - link "TED.com Terms of Use":
+            - /url: /about/our-organization/our-policies-terms/ted-com-terms-of-use
+        - listitem:
+          - link "Jobs":
+            - /url: /about/our-organization/jobs-at-ted
+        - listitem:
+          - link "Press":
+            - /url: /about/our-organization/contact-us/press-and-media-information
+        - listitem:
+          - link "Help":
+            - /url: https://support.ted.com
+        - listitem:
+          - button "Privacy Preferences"
+    - text: © TED Conferences, LLC. All rights reserved.
+- region "Notifications alt+T"
+- iframe
+- alert
+- region "Preference center":
+  - dialog "Privacy Preference Center":
+    - img "Company Logo":
+      - img "Company Logo"
+    - button "Close preference center"
+    - heading "Privacy Preference Center" [level=2]
+    - text: When you visit TED.com, we may store or retrieve information on your browser, mostly in the form of cookies. You can learn more about this in our privacy policy. We use cookies to customize your experience. We do not sell data collected from cookies to any third party, but may provide information to partners to help us update and maintain our website. The information does not usually directly identify you, but it can give you a more personalized experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different consent preferences below to find out more. As a reminder, blocking some types of cookies may impact your browsing experience on TED.com.
+    - link "More information about your privacy, opens in a new tab":
+      - /url: https://www.ted.com/about/our-organization/our-policies-terms/privacy-policy
+      - text: More information
+    - heading "Manage Consent Preferences" [level=3]
+    - button "Strictly Necessary Cookies Always Active"
+    - heading "Strictly Necessary Cookies" [level=4]
+    - text: Always Active
+    - button "Performance Cookies"
+    - heading "Performance Cookies" [level=4]
+    - switch "Performance Cookies" [checked]
+    - button "Targeting Cookies"
+    - heading "Targeting Cookies" [level=4]
+    - switch "Targeting Cookies" [checked]
+    - button "Functional Cookies"
+    - heading "Functional Cookies" [level=4]
+    - switch "Functional Cookies" [checked]
+    - button "Reject All"
+    - button "Confirm My Choices"
+```
